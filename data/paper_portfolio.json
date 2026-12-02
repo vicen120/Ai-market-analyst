@@ -1,0 +1,102 @@
+{
+  "cash": 97922.27548855469,
+  "positions": {
+    "BRK-B": {
+      "name": "Berkshire Hathaway",
+      "shares": 1.721792795730576,
+      "avg_cost": 580.7899780273438
+    },
+    "AAPL": {
+      "name": "Apple",
+      "shares": 2.7890890170342284,
+      "avg_cost": 358.5400085449219
+    },
+    "GOOGL": {
+      "name": "Google",
+      "shares": 0.06810133648457194,
+      "avg_cost": 293.67999267578125
+    },
+    "TSLA": {
+      "name": "Tesla",
+      "shares": 0.1424760676897521,
+      "avg_cost": 421.123357577868
+    }
+  },
+  "trades": [
+    {
+      "time": "2026-12-01T16:59:40+00:00",
+      "action": "BUY",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "price": 424.9200134277344,
+      "shares": 0.09413536368251751,
+      "amount": 40.0
+    },
+    {
+      "time": "2026-11-30T21:57:54+00:00",
+      "action": "BUY",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "price": 413.7300109863281,
+      "shares": 0.048340704007234586,
+      "amount": 20.0
+    },
+    {
+      "time": "2026-11-30T21:57:18+00:00",
+      "action": "SELL",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "price": 413.7300109863281,
+      "shares": 2.470875840303669,
+      "amount": 1022.2754885546897,
+      "realised": 2.2754885546896944
+    },
+    {
+      "time": "2026-11-30T21:57:03+00:00",
+      "action": "BUY",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "price": 413.7300109863281,
+      "shares": 0.048340704007234586,
+      "amount": 20.0
+    },
+    {
+      "time": "2026-11-30T20:59:55+00:00",
+      "action": "BUY",
+      "name": "Google",
+      "ticker": "GOOGL",
+      "price": 293.67999267578125,
+      "shares": 0.06810133648457194,
+      "amount": 20.0
+    },
+    {
+      "time": "2026-11-30T19:03:37+00:00",
+      "action": "BUY",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "price": 412.79071044921875,
+      "shares": 2.422535136296434,
+      "amount": 1000.0
+    },
+    {
+      "time": "2026-11-30T10:12:02+00:00",
+      "action": "BUY",
+      "name": "Apple",
+      "ticker": "AAPL",
+      "price": 358.5400085449219,
+      "shares": 2.7890890170342284,
+      "amount": 1000.0
+    },
+    {
+      "time": "2026-11-30T10:11:46+00:00",
+      "action": "BUY",
+      "name": "Berkshire Hathaway",
+      "ticker": "BRK-B",
+      "price": 580.7899780273438,
+      "shares": 1.721792795730576,
+      "amount": 1000.0
+    }
+  ],
+  "realised_pnl": 2.2754885546896944,
+  "created": "2026-11-30T10:11+00:00"
+}
