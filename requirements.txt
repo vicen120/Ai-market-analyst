@@ -1,0 +1,10 @@
+streamlit>=1.36
+yfinance
+pandas
+numpy
+plotly
+feedparser
+requests
+google-genai
+pydantic
+python-dotenv
